@@ -1,0 +1,49 @@
+{
+  "name": "router-livestore-ws-issue",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "dev:cf": "wrangler dev",
+    "build": "tsc -b && vite build",
+    "lint": "eslint .",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@cloudflare/workers-types": "4.20251118.0",
+    "@livestore/adapter-cloudflare": "0.4.0-dev.22",
+    "@livestore/adapter-web": "0.4.0-dev.22",
+    "@livestore/common": "0.4.0-dev.22",
+    "@livestore/devtools-vite": "0.4.0-dev.22",
+    "@livestore/livestore": "0.4.0-dev.22",
+    "@livestore/peer-deps": "0.4.0-dev.22",
+    "@livestore/react": "0.4.0-dev.22",
+    "@livestore/sync-cf": "0.4.0-dev.22",
+    "@livestore/utils": "0.4.0-dev.22",
+    "@livestore/wa-sqlite": "0.4.0-dev.22",
+    "@tailwindcss/vite": "4.1.18",
+    "clsx": "2.1.1",
+    "lucide-react": "0.562.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-error-boundary": "6.0.1",
+    "tailwind-merge": "3.4.0",
+    "wouter": "3.9.0",
+    "wrangler": "^4.42.2"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.1",
+    "@types/node": "^24.10.1",
+    "@types/react": "^19.2.5",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^5.1.1",
+    "eslint": "^9.39.1",
+    "eslint-plugin-react-hooks": "^7.0.1",
+    "eslint-plugin-react-refresh": "^0.4.24",
+    "globals": "^16.5.0",
+    "typescript": "~5.9.3",
+    "typescript-eslint": "^8.46.4",
+    "vite": "^7.2.4"
+  }
+}
